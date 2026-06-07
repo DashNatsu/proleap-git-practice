@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 This is for my practice
 this is a comment from my feature branch
 this is comment for both main and centos branch
 
+=======
+Team Members:
+1. Student Name - Junior DevOps Engineer
+2. Trainer - DevOps Mentor
+>>>>>>> feature-deployment-notes

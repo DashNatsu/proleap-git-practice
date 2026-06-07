@@ -1,0 +1,6 @@
+This is my new file
+<<<<<<< HEAD
+this is for my centos branch
+=======
+this is for pinku brance
+>>>>>>> pinku
